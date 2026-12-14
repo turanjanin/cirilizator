@@ -384,6 +384,7 @@ if (window.contentScriptInjected !== true) {
             "vidjet",
             "vindjakn",
             "višedjel",
+			"višedjet",
             "višenedje",
             "vrijedje",
             "vododjelni",
